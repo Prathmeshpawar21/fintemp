@@ -1,0 +1,31 @@
+/* src/pages/Landing/styles/colors.css */
+
+:root {
+  /* Primary Blue Gradient */
+  --primary-blue: #0066FF;
+  --primary-blue-dark: #0052CC;
+  --primary-blue-light: #4da3ff;
+  --primary-blue-lighter: #b3d9ff;
+  
+  /* Accent Colors */
+  --accent-cyan: #00b8ff;
+  --accent-sky: #1e7cf7;
+  
+  /* Backgrounds */
+  --bg-gradient-start: #f0f9ff;
+  --bg-gradient-mid: #ffffff;
+  --bg-gradient-end: #e0f2fe;
+  
+  /* Text Colors */
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+  
+  /* Glass Effects */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 102, 255, 0.15);
+  --glass-shadow: rgba(0, 102, 255, 0.08);
+}
+
+
+

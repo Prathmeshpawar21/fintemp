@@ -1,0 +1,99 @@
+/* src/pages/Landing/styles/variables.css */
+
+:root {
+  /* ============================================
+     PRIMARY BLUE GRADIENT COLORS
+  ============================================ */
+  --color-primary: #0066FF;
+  --color-primary-dark: #0052CC;
+  --color-primary-light: #1e7cf7;
+  --color-primary-lighter: #4da3ff;
+  --color-primary-lightest: #b3d9ff;
+  
+  /* ============================================
+     ACCENT COLORS
+  ============================================ */
+  --color-accent-cyan: #00b8ff;
+  --color-accent-sky: #0ea5e9;
+  
+  /* ============================================
+     BACKGROUND COLORS
+  ============================================ */
+  --bg-gradient-start: #f0f9ff;
+  --bg-gradient-mid: #ffffff;
+  --bg-gradient-end: #e0f2fe;
+  
+  --bg-light: #ffffff;
+  --bg-light-alt: #f9fafb;
+  --bg-section: #f0f9ff;
+  
+  /* ============================================
+     TEXT COLORS
+  ============================================ */
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+  --text-quaternary: #9ca3af;
+  
+  /* ============================================
+     GLASS MORPHISM
+  ============================================ */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 102, 255, 0.15);
+  --glass-shadow: rgba(0, 102, 255, 0.08);
+  --glass-hover-border: rgba(0, 102, 255, 0.25);
+  --glass-hover-shadow: rgba(0, 102, 255, 0.15);
+  
+  /* ============================================
+     SHADOWS
+  ============================================ */
+  --shadow-sm: 0 2px 10px var(--glass-shadow);
+  --shadow-md: 0 4px 20px var(--glass-shadow);
+  --shadow-lg: 0 8px 32px var(--glass-shadow);
+  --shadow-xl: 0 20px 60px var(--glass-hover-shadow);
+  
+  --shadow-primary-sm: 0 4px 20px rgba(0, 102, 255, 0.25);
+  --shadow-primary-md: 0 10px 30px rgba(0, 102, 255, 0.3);
+  --shadow-primary-lg: 0 10px 40px rgba(0, 102, 255, 0.3);
+  --shadow-primary-xl: 0 15px 50px rgba(0, 102, 255, 0.4);
+  
+  /* ============================================
+     GRADIENTS
+  ============================================ */
+  --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  --gradient-primary-alt: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent-cyan) 100%);
+  --gradient-text: linear-gradient(135deg, var(--color-primary-lighter) 0%, var(--color-primary-light) 100%);
+  
+  --gradient-bg: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-mid) 50%, var(--bg-gradient-end) 100%);
+  --gradient-section: linear-gradient(135deg, var(--bg-section) 0%, var(--bg-gradient-end) 100%);
+  
+  /* ============================================
+     ORBS & EFFECTS
+  ============================================ */
+  --orb-1: radial-gradient(circle, var(--color-primary-lightest) 0%, transparent 70%);
+  --orb-2: radial-gradient(circle, var(--color-primary-lighter) 0%, transparent 70%);
+  --orb-3: radial-gradient(circle, var(--bg-gradient-end) 0%, transparent 70%);
+  
+  /* ============================================
+     BORDERS
+  ============================================ */
+  --border-color: rgba(0, 102, 255, 0.1);
+  --border-color-hover: rgba(0, 102, 255, 0.2);
+  
+  /* ============================================
+     RADIUS
+  ============================================ */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 15px;
+  --radius-2xl: 20px;
+  --radius-full: 50px;
+  
+  /* ============================================
+     TRANSITIONS
+  ============================================ */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
